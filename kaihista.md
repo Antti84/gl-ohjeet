@@ -1,5 +1,21 @@
+## ARG Flag sign
+- Flap motility sign -> Ei posteriorista repeämää  
+- No hydrodissection  
+- No/minimal nucleus rotation  
+- Anterior Chamber!  
+<details open>
+  <summary>Safe asetukset phacoon</summary>
 
-### Sulculs IOL power
+|Asetus|Arvo|
+|-|-|
+|Bottle|90cm|
+|Phaco burst|40%|
+|AFR|30 cc/min|
+|Vac|400 mmHg|
+
+</details>
+
+## Sulculs IOL power
 
 |In the bag IOL Power|Sulcus IOL power|
 |--------------------|----------------|
